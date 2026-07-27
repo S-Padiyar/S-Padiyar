@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sunmay
 
-<!--
-**S-Padiyar/S-Padiyar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Georgia Tech interested in software engineering,
+systems, robotics, and building reliable products.
 
-Here are some ideas to get you started:
+## Featured work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Interactive portfolio with a React frontend and Cloudflare backend
+- Prompt-engineering research presented at MIT URTC and published through IEEE
+- FTC robotics software using autonomous navigation, vision, and odometry
+
+## Currently
+
+Looking for software engineering internship opportunities.
+
+sunmaypadiyar.me | https://www.linkedin.com/in/sunmay-padiyar/
