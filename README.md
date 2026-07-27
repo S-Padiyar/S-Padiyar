@@ -13,4 +13,4 @@ systems, robotics, and building reliable products.
 
 Looking for software engineering internship opportunities.
 
-sunmaypadiyar.me | https://www.linkedin.com/in/sunmay-padiyar/
+https://sunmaypadiyar.me | https://www.linkedin.com/in/sunmay-padiyar/
