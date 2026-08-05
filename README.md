@@ -1,7 +1,7 @@
 # Hi, I'm Sunmay
 
 Computer Science student at Georgia Tech interested in software engineering,
-systems, robotics, and building reliable products.
+systems, and robotics.
 
 ## Featured work
 
