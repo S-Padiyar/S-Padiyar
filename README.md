@@ -11,6 +11,6 @@ systems, and robotics.
 
 ## Currently
 
-Looking for software engineering internship opportunities.
+Looking for software engineering or robotics internship opportunities.
 
 https://sunmaypadiyar.me | https://www.linkedin.com/in/sunmay-padiyar/
