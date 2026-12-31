@@ -13,4 +13,4 @@ systems, and robotics.
 
 Looking for software engineering or robotics internship opportunities.
 
-https://sunmaypadiyar.me | https://www.linkedin.com/in/sunmay-padiyar/
+https://www.linkedin.com/in/sunmay-padiyar/
